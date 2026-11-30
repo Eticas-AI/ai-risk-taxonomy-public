@@ -2476,9 +2476,9 @@ concepts:
   type: group
   broader: security-misuse
   label: Harmful & Malicious Misuse
-  definition: Risks from deliberate misuse of the AI system to generate harmful content, manipulate users,
-    or operate beyond its intended purpose. These risks involve explicit malicious intent (human or otherwise)
-    — distinguishing them from unintentional system failures (which belong under Reliability).
+  definition: Risks from deliberate misuse of the AI system to generate harmful content or to manipulate
+    users. These risks involve explicit malicious intent (human or otherwise) — distinguishing them from
+    unintentional system failures (which belong under Reliability).
   mappings:
   - framework: eu_ai_act
     target_id: article-5-1a

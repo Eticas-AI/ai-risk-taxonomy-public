@@ -59,6 +59,12 @@ concepts:
     target_label: Article 10(2)(g) — measures to detect, prevent and mitigate possible biases
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_10/par_2/pnt_g/2026-07-27
     relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-4a-2
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_4a/par_2/2026-07-27
+    target_label: Article 4a(2)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_4a/par_2/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.7.4
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.7.4
@@ -142,6 +148,12 @@ concepts:
   - pre-processing
   - post-processing
   mappings:
+  - framework: eu_ai_act
+    target_id: article-10-4
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_10/par_4/2026-07-27
+    target_label: Article 10(4)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_10/par_4/2026-07-27
+    relation: relatedMatch
   - framework: nist_600
     target_id: harmful-bias
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-600-1/harmful-bias
@@ -186,7 +198,13 @@ concepts:
     target_label: Article 15(4), third subparagraph — continuously learning systems and feedback loops
       from possibly biased outputs
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_4/2026-07-27
-    relation: closeMatch
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-10-2f
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_10/par_2/pnt_f/2026-07-27
+    target_label: Article 10(2)(f) — examination of data sets in view of possible biases
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_10/par_2/pnt_f/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.6.2.6
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.6.2.6
@@ -318,6 +336,18 @@ concepts:
   - post-processing
   source: HRA
   mappings:
+  - framework: eu_ai_act
+    target_id: article-10-3
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_10/par_3/2026-07-27
+    target_label: Article 10(3)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_10/par_3/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-13-3b-v
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-13-3b-v
+    target_label: Article 13(3)(b)(v)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_13/par_3/pnt_b/2026-07-27
+    relation: relatedMatch
   - framework: aiuc1
     target_id: C.5
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/C.5
@@ -348,12 +378,6 @@ concepts:
     and protected groups. These are observable differences in what the system does to or for different
     groups.
   mappings:
-  - framework: eu_ai_act
-    target_id: annex-iii
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/anx_III/2026-07-27
-    target_label: Annex III — High-risk AI systems referred to in Article 6(2)
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/anx_III/2026-07-27
-    relation: relatedMatch
   - framework: iso_42001
     target_id: A.5.2
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.5.2
@@ -423,16 +447,16 @@ concepts:
   - Accessibility barriers
   mappings:
   - framework: eu_ai_act
-    target_id: article-10
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_10/2026-07-27
-    target_label: Article 10 — Data and data governance
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_10/2026-07-27
-    relation: closeMatch
+    target_id: article-16-l
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-16-l
+    target_label: Article 16, point (l)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_16/2026-07-27
+    relation: relatedMatch
   - framework: eu_ai_act
-    target_id: article-5-1c
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_5/par_1/pnt_c/2026-07-27
-    target_label: Article 5(1)(c) — social scoring
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_5/par_1/pnt_c/2026-07-27
+    target_id: annex-iv-2g
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/annex-iv-2g
+    target_label: Annex IV, point 2(g)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/anx_IV/2026-07-27
     relation: relatedMatch
   - framework: iso_42001
     target_id: A.5.2
@@ -539,26 +563,6 @@ concepts:
   definition: Risks related to how bias is amplified or perpetuated over time through interaction between
     AI systems and the social systems they operate in.
   mappings:
-  - framework: eu_ai_act
-    target_id: article-15-4-sub3
-    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-15-4-sub3
-    target_label: Article 15(4), third subparagraph — continuously learning systems and feedback loops
-      from possibly biased outputs
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_4/2026-07-27
-    relation: narrowMatch
-  - framework: eu_ai_act
-    target_id: article-9
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_9/2026-07-27
-    target_label: Article 9 — Risk management system
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_9/2026-07-27
-    relation: relatedMatch
-  - framework: eu_ai_act
-    target_id: article-72
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_72/2026-07-27
-    target_label: Article 72 — Post-market monitoring by providers and post-market monitoring plan for
-      high-risk AI systems
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_72/2026-07-27
-    relation: relatedMatch
   - framework: iso_42001
     target_id: A.6.2.6
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.6.2.6
@@ -625,13 +629,6 @@ concepts:
   maturity: established
   perspective: rights & ethics
   mappings:
-  - framework: eu_ai_act
-    target_id: article-4a-1
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_4a/par_1/2026-07-27
-    target_label: Article 4a(1) — processing of special categories of personal data by providers of high-risk
-      AI systems for bias detection and correction
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_4a/par_1/2026-07-27
-    relation: relatedMatch
   - framework: iso_42001
     target_id: A.7.2
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.7.2
@@ -713,12 +710,6 @@ concepts:
   definition: Risks from how personal data, and data entrusted to the system under terms of use, is obtained,
     processed and repurposed.
   mappings:
-  - framework: eu_ai_act
-    target_id: article-5
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_5/2026-07-27
-    target_label: Article 5 — Prohibited AI practices
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_5/2026-07-27
-    relation: relatedMatch
   - framework: dpv_ai
     target_id: Collect
     target_uri: https://w3id.org/dpv#Collect
@@ -741,17 +732,30 @@ concepts:
   - post-processing
   mappings:
   - framework: eu_ai_act
-    target_id: article-10
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_10/2026-07-27
-    target_label: Article 10 — Data and data governance
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_10/2026-07-27
-    relation: closeMatch
-  - framework: eu_ai_act
     target_id: article-4a-1
     target_uri: http://data.europa.eu/eli/reg/2024/1689/art_4a/par_1/2026-07-27
     target_label: Article 4a(1) — processing of special categories of personal data by providers of high-risk
       AI systems for bias detection and correction
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_4a/par_1/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-5-1e
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_5/par_1/pnt_e/2026-07-27
+    target_label: Article 5(1)(e) — facial recognition databases built by untargeted scraping of facial
+      images
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_5/par_1/pnt_e/2026-07-27
+    relation: narrowMatch
+  - framework: eu_ai_act
+    target_id: article-10-2b
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_10/par_2/pnt_b/2026-07-27
+    target_label: Article 10(2)(b)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_10/par_2/pnt_b/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-4a-2
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_4a/par_2/2026-07-27
+    target_label: Article 4a(2)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_4a/par_2/2026-07-27
     relation: relatedMatch
   - framework: coe_ai_convention
     target_id: article-11-a
@@ -837,6 +841,18 @@ concepts:
   - in-processing
   - post-processing
   mappings:
+  - framework: eu_ai_act
+    target_id: article-4a-1e
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_4a/par_1/pnt_e/2026-07-27
+    target_label: Article 4a(1)(e)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_4a/par_1/pnt_e/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-4a-1c
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_4a/par_1/pnt_c/2026-07-27
+    target_label: Article 4a(1)(c)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_4a/par_1/pnt_c/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.7.2
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.7.2
@@ -943,10 +959,9 @@ concepts:
   source: HRA
   mappings:
   - framework: eu_ai_act
-    target_id: article-15-5
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_15/par_5/2026-07-27
-    target_label: Article 15(5) — resilience against attempts by unauthorized third parties to alter use,
-      outputs or performance
+    target_id: article-15-5-sub3
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-15-5-sub3
+    target_label: Article 15(5), third subparagraph
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_5/2026-07-27
     relation: relatedMatch
   - framework: aiuc1
@@ -1003,11 +1018,11 @@ concepts:
   perspective: technical soundness
   mappings:
   - framework: eu_ai_act
-    target_id: article-15
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_15/2026-07-27
-    target_label: Article 15 — Accuracy, robustness and cybersecurity
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/2026-07-27
-    relation: closeMatch
+    target_id: article-15-1
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_15/par_1/2026-07-27
+    target_label: Article 15(1)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_1/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.6.2.4
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.6.2.4
@@ -1170,6 +1185,12 @@ concepts:
   lifecycle_stages:
   - post-processing
   mappings:
+  - framework: eu_ai_act
+    target_id: article-15-1
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_15/par_1/2026-07-27
+    target_label: Article 15(1)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_1/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.6.2.6
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.6.2.6
@@ -1272,7 +1293,13 @@ concepts:
     target_label: Article 72 — Post-market monitoring by providers and post-market monitoring plan for
       high-risk AI systems
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_72/2026-07-27
-    relation: closeMatch
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-26-5-sub1
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-26-5-sub1
+    target_label: Article 26(5), first subparagraph
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_26/par_5/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.6.2.6
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.6.2.6
@@ -1314,18 +1341,18 @@ concepts:
   - post-processing
   mappings:
   - framework: eu_ai_act
-    target_id: article-5-1b
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_5/par_1/pnt_b/2026-07-27
-    target_label: Article 5(1)(b) — exploitation of vulnerabilities due to age, disability or a specific
-      social or economic situation
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_5/par_1/pnt_b/2026-07-27
-    relation: closeMatch
-  - framework: eu_ai_act
     target_id: article-5-1a
     target_uri: http://data.europa.eu/eli/reg/2024/1689/art_5/par_1/pnt_a/2026-07-27
     target_label: Article 5(1)(a) — subliminal, purposefully manipulative or deceptive techniques
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_5/par_1/pnt_a/2026-07-27
     relation: closeMatch
+  - framework: eu_ai_act
+    target_id: article-5-1b
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_5/par_1/pnt_b/2026-07-27
+    target_label: Article 5(1)(b) — exploitation of vulnerabilities due to age, disability or a specific
+      social or economic situation
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_5/par_1/pnt_b/2026-07-27
+    relation: narrowMatch
   - framework: aiuc1
     target_id: C.3
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/C.3
@@ -1360,10 +1387,16 @@ concepts:
   - post-processing
   mappings:
   - framework: eu_ai_act
-    target_id: article-50
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_50/2026-07-27
-    target_label: Article 50 — Transparency obligations for providers and deployers of certain AI systems
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_50/2026-07-27
+    target_id: article-50-4
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_50/par_4/2026-07-27
+    target_label: Article 50(4)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_50/par_4/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-50-2
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_50/par_2/2026-07-27
+    target_label: Article 50(2)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_50/par_2/2026-07-27
     relation: relatedMatch
   - framework: coe_ai_convention
     target_id: article-8
@@ -1444,11 +1477,11 @@ concepts:
   maturity: emerging
   mappings:
   - framework: eu_ai_act
-    target_id: article-15-4
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_15/par_4/2026-07-27
-    target_label: Article 15(4) — resilience regarding errors, faults or inconsistencies
+    target_id: article-15-4-sub1
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-15-4-sub1
+    target_label: Article 15(4), first subparagraph
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_4/2026-07-27
-    relation: broadMatch
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.6.2.6
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.6.2.6
@@ -1482,6 +1515,13 @@ concepts:
   scope: ALL
   lifecycle_stages:
   - post-processing
+  mappings:
+  - framework: eu_ai_act
+    target_id: article-15-4-sub2
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-15-4-sub2
+    target_label: Article 15(4), second subparagraph
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_4/2026-07-27
+    relation: relatedMatch
 - id: infrastructure-dependency
   type: category
   broader: reliability-resilience
@@ -1494,6 +1534,13 @@ concepts:
   scope: ALL
   lifecycle_stages:
   - post-processing
+  mappings:
+  - framework: eu_ai_act
+    target_id: article-15-4-sub2
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-15-4-sub2
+    target_label: Article 15(4), second subparagraph
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_4/2026-07-27
+    relation: relatedMatch
 - id: measurement-validity
   type: group
   broader: reliability
@@ -1547,13 +1594,7 @@ concepts:
     target_uri: http://data.europa.eu/eli/reg/2024/1689/art_17/2026-07-27
     target_label: Article 17 — Quality management system
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_17/2026-07-27
-    relation: closeMatch
-  - framework: eu_ai_act
-    target_id: article-9
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_9/2026-07-27
-    target_label: Article 9 — Risk management system
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_9/2026-07-27
-    relation: narrowMatch
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.3
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.3
@@ -1660,6 +1701,12 @@ concepts:
   - pre-processing
   - post-processing
   mappings:
+  - framework: eu_ai_act
+    target_id: article-17-1m
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_17/par_1/pnt_m/2026-07-27
+    target_label: Article 17(1)(m)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_17/par_1/pnt_m/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.3.2
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.3.2
@@ -1697,6 +1744,12 @@ concepts:
   - post-processing
   source: HRA
   mappings:
+  - framework: eu_ai_act
+    target_id: article-26-5-sub1
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-26-5-sub1
+    target_label: Article 26(5), first subparagraph
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_26/par_5/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.5.2
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.5.2
@@ -1727,12 +1780,6 @@ concepts:
   label: Documentation & auditability
   definition: Risks from incomplete, inaccessible, or absent documentation and audit trails.
   mappings:
-  - framework: eu_ai_act
-    target_id: article-11
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_11/2026-07-27
-    target_label: Article 11 — Technical documentation
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_11/2026-07-27
-    relation: closeMatch
   - framework: iso_42001
     target_id: A.6.2.7
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.6.2.7
@@ -1765,17 +1812,17 @@ concepts:
   - post-processing
   mappings:
   - framework: eu_ai_act
-    target_id: article-11
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_11/2026-07-27
-    target_label: Article 11 — Technical documentation
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_11/2026-07-27
-    relation: closeMatch
+    target_id: article-11-1
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_11/par_1/2026-07-27
+    target_label: Article 11(1)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_11/par_1/2026-07-27
+    relation: relatedMatch
   - framework: eu_ai_act
     target_id: annex-iv
     target_uri: http://data.europa.eu/eli/reg/2024/1689/anx_IV/2026-07-27
     target_label: Annex IV — Technical documentation referred to in Article 11(1)
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/anx_IV/2026-07-27
-    relation: closeMatch
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.6.2.7
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.6.2.7
@@ -1811,6 +1858,12 @@ concepts:
   lifecycle_stages:
   - post-processing
   mappings:
+  - framework: eu_ai_act
+    target_id: article-12
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_12/2026-07-27
+    target_label: Article 12 — Record-keeping
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_12/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.6.2.8
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.6.2.8
@@ -1841,17 +1894,11 @@ concepts:
     and evaluation, remediation of failures, and incident response.
   mappings:
   - framework: eu_ai_act
-    target_id: article-17
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_17/2026-07-27
-    target_label: Article 17 — Quality management system
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_17/2026-07-27
-    relation: closeMatch
-  - framework: eu_ai_act
     target_id: article-9
     target_uri: http://data.europa.eu/eli/reg/2024/1689/art_9/2026-07-27
     target_label: Article 9 — Risk management system
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_9/2026-07-27
-    relation: narrowMatch
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.9
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.9
@@ -1894,11 +1941,11 @@ concepts:
   - post-processing
   mappings:
   - framework: eu_ai_act
-    target_id: chapter-iii
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/cpt_III/2026-07-27
-    target_label: Chapter III — High-risk AI systems
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/cpt_III/2026-07-27
-    relation: closeMatch
+    target_id: article-17-1a
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_17/par_1/pnt_a/2026-07-27
+    target_label: Article 17(1)(a)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_17/par_1/pnt_a/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.2
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.2
@@ -1922,6 +1969,12 @@ concepts:
   lifecycle_stages:
   - post-processing
   mappings:
+  - framework: eu_ai_act
+    target_id: article-17-1a
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_17/par_1/pnt_a/2026-07-27
+    target_label: Article 17(1)(a)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_17/par_1/pnt_a/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.6.2.6
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.6.2.6
@@ -1959,6 +2012,18 @@ concepts:
   - Fitness for purpose
   - Task success
   mappings:
+  - framework: eu_ai_act
+    target_id: article-9-8
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_9/par_8/2026-07-27
+    target_label: Article 9(8)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_9/par_8/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-26-1
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_26/par_1/2026-07-27
+    target_label: Article 26(1)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_26/par_1/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.9.4
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.9.4
@@ -2020,11 +2085,11 @@ concepts:
   source: HRA
   mappings:
   - framework: eu_ai_act
-    target_id: article-10
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_10/2026-07-27
-    target_label: Article 10 — Data and data governance
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_10/2026-07-27
-    relation: closeMatch
+    target_id: article-10-2
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_10/par_2/2026-07-27
+    target_label: Article 10(2)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_10/par_2/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.7
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.7
@@ -2059,11 +2124,17 @@ concepts:
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_26/par_2/2026-07-27
     relation: relatedMatch
   - framework: eu_ai_act
-    target_id: article-14
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_14/2026-07-27
-    target_label: Article 14 — Human oversight
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_14/2026-07-27
-    relation: closeMatch
+    target_id: article-14-4d
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_14/par_4/pnt_d/2026-07-27
+    target_label: Article 14(4)(d)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_14/par_4/pnt_d/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-14-4e
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_14/par_4/pnt_e/2026-07-27
+    target_label: Article 14(4)(e)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_14/par_4/pnt_e/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.9.3
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.9.3
@@ -2134,13 +2205,6 @@ concepts:
   maturity: established
   perspective: technical soundness
   mappings:
-  - framework: eu_ai_act
-    target_id: article-15-5
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_15/par_5/2026-07-27
-    target_label: Article 15(5) — resilience against attempts by unauthorized third parties to alter use,
-      outputs or performance
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_5/2026-07-27
-    relation: closeMatch
   - framework: aiuc1
     target_id: B
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/B
@@ -2203,12 +2267,11 @@ concepts:
     or corrupted training data.
   mappings:
   - framework: eu_ai_act
-    target_id: article-15-5
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_15/par_5/2026-07-27
-    target_label: Article 15(5) — resilience against attempts by unauthorized third parties to alter use,
-      outputs or performance
+    target_id: article-15-5-sub3
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-15-5-sub3
+    target_label: Article 15(5), third subparagraph
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_5/2026-07-27
-    relation: closeMatch
+    relation: relatedMatch
   - framework: aiuc1
     target_id: B.1
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/B.1
@@ -2249,6 +2312,12 @@ concepts:
   lifecycle_stages:
   - post-processing
   mappings:
+  - framework: eu_ai_act
+    target_id: article-15-5-sub3
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-15-5-sub3
+    target_label: Article 15(5), third subparagraph
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_5/2026-07-27
+    relation: relatedMatch
   - framework: aiuc1
     target_id: B.2
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/B.2
@@ -2348,12 +2417,11 @@ concepts:
   - Backdoor attacks
   mappings:
   - framework: eu_ai_act
-    target_id: article-15-5
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_15/par_5/2026-07-27
-    target_label: Article 15(5) — resilience against attempts by unauthorized third parties to alter use,
-      outputs or performance
+    target_id: article-15-5-sub3
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-15-5-sub3
+    target_label: Article 15(5), third subparagraph
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_5/2026-07-27
-    relation: broadMatch
+    relation: relatedMatch
   - framework: aiuc1
     target_id: B.1
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/B.1
@@ -2389,6 +2457,12 @@ concepts:
     of technical details that enable targeting. Unlike Governance risks, this includes whether the system
     and its environment can be technically compromised.
   mappings:
+  - framework: eu_ai_act
+    target_id: article-15-5-sub1
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-15-5-sub1
+    target_label: Article 15(5), first subparagraph
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_5/2026-07-27
+    relation: relatedMatch
   - framework: aiuc1
     target_id: B
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/B
@@ -2415,11 +2489,17 @@ concepts:
   - post-processing
   mappings:
   - framework: eu_ai_act
-    target_id: article-25
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_25/2026-07-27
-    target_label: Article 25 — Responsibilities along the AI value chain
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_25/2026-07-27
-    relation: closeMatch
+    target_id: article-25-4-sub1
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-25-4-sub1
+    target_label: Article 25(4), first subparagraph
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_25/par_4/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-53-1b
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_53/par_1/pnt_b/2026-07-27
+    target_label: Article 53(1)(b)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_53/par_1/pnt_b/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.10
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.10
@@ -2448,6 +2528,18 @@ concepts:
     target_uri: http://data.europa.eu/eli/reg/2024/1689/art_73/2026-07-27
     target_label: Article 73 — Reporting of serious incidents
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_73/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-17-1i
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_17/par_1/pnt_i/2026-07-27
+    target_label: Article 17(1)(i)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_17/par_1/pnt_i/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-15-5-sub3
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/article-15-5-sub3
+    target_label: Article 15(5), third subparagraph
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_15/par_5/2026-07-27
     relation: relatedMatch
   - framework: iso_42001
     target_id: A.8.4
@@ -2480,12 +2572,6 @@ concepts:
     users. These risks involve explicit malicious intent (human or otherwise) — distinguishing them from
     unintentional system failures (which belong under Reliability).
   mappings:
-  - framework: eu_ai_act
-    target_id: article-5-1a
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_5/par_1/pnt_a/2026-07-27
-    target_label: Article 5(1)(a) — subliminal, purposefully manipulative or deceptive techniques
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_5/par_1/pnt_a/2026-07-27
-    relation: closeMatch
   - framework: aiuc1
     target_id: F
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/F
@@ -2546,12 +2632,6 @@ concepts:
     target_uri: http://data.europa.eu/eli/reg/2024/1689/art_95/par_2/pnt_b/2026-07-27
     target_label: Article 95(2)(b) — codes of conduct on the impact of AI systems on environmental sustainability
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_95/par_2/pnt_b/2026-07-27
-    relation: relatedMatch
-  - framework: eu_ai_act
-    target_id: annex-xi-s1-2e
-    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/annex-xi-s1-2e
-    target_label: Annex XI, Section 1, point 2(e) — known or estimated energy consumption of the model
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/anx_XI/2026-07-27
     relation: relatedMatch
   - framework: iso_42001
     target_id: A.5.2
@@ -2628,6 +2708,12 @@ concepts:
   - in-processing
   source: HRA
   mappings:
+  - framework: eu_ai_act
+    target_id: annex-xi-s1-2e
+    target_uri: https://taxonomy.eticas.ai/external/eu-ai-act-2026-07-27/annex-xi-s1-2e
+    target_label: Annex XI, Section 1, point 2(e) — known or estimated energy consumption of the model
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/anx_XI/2026-07-27
+    relation: relatedMatch
   - framework: nist_600
     target_id: environmental
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-600-1/environmental
@@ -2681,12 +2767,6 @@ concepts:
   maturity: established
   perspective: governance & compliance
   mappings:
-  - framework: eu_ai_act
-    target_id: article-13
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_13/2026-07-27
-    target_label: Article 13 — Transparency and provision of information to deployers
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_13/2026-07-27
-    relation: closeMatch
   - framework: iso_42001
     target_id: A.8
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.8
@@ -2777,6 +2857,12 @@ concepts:
   - post-processing
   source: HRA
   mappings:
+  - framework: eu_ai_act
+    target_id: article-13-1
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_13/par_1/2026-07-27
+    target_label: Article 13(1)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_13/par_1/2026-07-27
+    relation: relatedMatch
   - framework: nist_rmf
     target_id: explainable-interpretable
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/explainable-interpretable
@@ -2808,11 +2894,17 @@ concepts:
   - Ineffective communication with affected parties
   mappings:
   - framework: eu_ai_act
-    target_id: article-86
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_86/2026-07-27
-    target_label: Article 86 — Right to explanation of individual decision-making
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_86/2026-07-27
-    relation: narrowMatch
+    target_id: article-86-1
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_86/par_1/2026-07-27
+    target_label: Article 86(1)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_86/par_1/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-26-11
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_26/par_11/2026-07-27
+    target_label: Article 26(11)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_26/par_11/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.8.3
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.8.3
@@ -2893,12 +2985,6 @@ concepts:
   label: Communication & disclosure
   definition: Risks from inadequate communication about system capabilities, limitations, and AI involvement.
   mappings:
-  - framework: eu_ai_act
-    target_id: article-13
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_13/2026-07-27
-    target_label: Article 13 — Transparency and provision of information to deployers
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_13/2026-07-27
-    relation: closeMatch
   - framework: iso_42001
     target_id: A.8.2
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.8.2
@@ -2941,11 +3027,11 @@ concepts:
   source: HRA
   mappings:
   - framework: eu_ai_act
-    target_id: article-13
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_13/2026-07-27
-    target_label: Article 13 — Transparency and provision of information to deployers
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_13/2026-07-27
-    relation: closeMatch
+    target_id: article-13-3b
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_13/par_3/pnt_b/2026-07-27
+    target_label: Article 13(3)(b)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_13/par_3/pnt_b/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.8.2
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.8.2
@@ -2978,11 +3064,23 @@ concepts:
   source: HRA
   mappings:
   - framework: eu_ai_act
-    target_id: article-50
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_50/2026-07-27
-    target_label: Article 50 — Transparency obligations for providers and deployers of certain AI systems
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_50/2026-07-27
-    relation: closeMatch
+    target_id: article-50-1
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_50/par_1/2026-07-27
+    target_label: Article 50(1)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_50/par_1/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-50-2
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_50/par_2/2026-07-27
+    target_label: Article 50(2)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_50/par_2/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-50-4
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_50/par_4/2026-07-27
+    target_label: Article 50(4)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_50/par_4/2026-07-27
+    relation: relatedMatch
   - framework: aiuc1
     target_id: E.16
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/E.16
@@ -3022,12 +3120,6 @@ concepts:
   maturity: emerging
   perspective: rights & ethics
   mappings:
-  - framework: eu_ai_act
-    target_id: article-14
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_14/2026-07-27
-    target_label: Article 14 — Human oversight
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_14/2026-07-27
-    relation: narrowMatch
   - framework: iso_42001
     target_id: A.9.3
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.9.3
@@ -3176,11 +3268,10 @@ concepts:
   - post-processing
   mappings:
   - framework: eu_ai_act
-    target_id: article-14-4b
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_14/par_4/pnt_b/2026-07-27
-    target_label: Article 14(4)(b) — awareness of the tendency to rely or over-rely on the system's output
-      (automation bias)
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_14/par_4/pnt_b/2026-07-27
+    target_id: article-14-4d
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_14/par_4/pnt_d/2026-07-27
+    target_label: Article 14(4)(d)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_14/par_4/pnt_d/2026-07-27
     relation: relatedMatch
   - framework: nist_600
     target_id: human-ai-configuration
@@ -3206,17 +3297,17 @@ concepts:
   - post-processing
   mappings:
   - framework: eu_ai_act
-    target_id: article-14
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_14/2026-07-27
-    target_label: Article 14 — Human oversight
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_14/2026-07-27
-    relation: closeMatch
-  - framework: eu_ai_act
     target_id: article-26-2
     target_uri: http://data.europa.eu/eli/reg/2024/1689/art_26/par_2/2026-07-27
     target_label: Article 26(2) — assignment of human oversight to persons with the necessary competence,
       training and authority
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_26/par_2/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-14-1
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_14/par_1/2026-07-27
+    target_label: Article 14(1)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_14/par_1/2026-07-27
     relation: relatedMatch
   - framework: aiuc1
     target_id: C.7
@@ -3258,19 +3349,6 @@ concepts:
   maturity: emerging
   perspective: operational viability
   mappings:
-  - framework: eu_ai_act
-    target_id: article-26-2
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_26/par_2/2026-07-27
-    target_label: Article 26(2) — assignment of human oversight to persons with the necessary competence,
-      training and authority
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_26/par_2/2026-07-27
-    relation: relatedMatch
-  - framework: eu_ai_act
-    target_id: article-4
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_4/2026-07-27
-    target_label: Article 4 — AI literacy
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_4/2026-07-27
-    relation: relatedMatch
   - framework: iso_42001
     target_id: A.4.6
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.4.6
@@ -3340,10 +3418,17 @@ concepts:
   - pre-processing
   mappings:
   - framework: eu_ai_act
-    target_id: article-4
-    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_4/2026-07-27
-    target_label: Article 4 — AI literacy
-    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_4/2026-07-27
+    target_id: article-26-2
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_26/par_2/2026-07-27
+    target_label: Article 26(2) — assignment of human oversight to persons with the necessary competence,
+      training and authority
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_26/par_2/2026-07-27
+    relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-4-1
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_4/par_1/2026-07-27
+    target_label: Article 4(1)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_4/par_1/2026-07-27
     relation: relatedMatch
   - framework: iso_42001
     target_id: A.4.6

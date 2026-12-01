@@ -2633,6 +2633,12 @@ concepts:
     target_label: Article 95(2)(b) — codes of conduct on the impact of AI systems on environmental sustainability
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_95/par_2/pnt_b/2026-07-27
     relation: relatedMatch
+  - framework: eu_ai_act
+    target_id: article-40-2
+    target_uri: http://data.europa.eu/eli/reg/2024/1689/art_40/par_2/2026-07-27
+    target_label: Article 40(2)
+    target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_40/par_2/2026-07-27
+    relation: relatedMatch
   - framework: iso_42001
     target_id: A.5.2
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.5.2

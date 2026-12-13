@@ -99,7 +99,7 @@ concepts:
   - framework: nist_600
     target_id: harmful-bias
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-600-1/harmful-bias
-    target_label: Harmful Bias or Homogenization
+    target_label: Harmful Bias and Homogenization
     relation: closeMatch
   - framework: oecd
     target_id: principle-1.2
@@ -157,7 +157,7 @@ concepts:
   - framework: nist_600
     target_id: harmful-bias
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-600-1/harmful-bias
-    target_label: Harmful Bias or Homogenization
+    target_label: Harmful Bias and Homogenization
     relation: broadMatch
   - framework: mit
     target_id: subdomain-1.1
@@ -408,7 +408,7 @@ concepts:
   - framework: nist_600
     target_id: harmful-bias
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-600-1/harmful-bias
-    target_label: Harmful Bias or Homogenization
+    target_label: Harmful Bias and Homogenization
     relation: broadMatch
   - framework: mit
     target_id: subdomain-1.3
@@ -477,7 +477,7 @@ concepts:
   - framework: nist_600
     target_id: harmful-bias
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-600-1/harmful-bias
-    target_label: Harmful Bias or Homogenization
+    target_label: Harmful Bias and Homogenization
     relation: broadMatch
   - framework: mit
     target_id: subdomain-1.1
@@ -518,7 +518,7 @@ concepts:
   - framework: nist_600
     target_id: harmful-bias
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-600-1/harmful-bias
-    target_label: Harmful Bias or Homogenization
+    target_label: Harmful Bias and Homogenization
     relation: broadMatch
   - framework: mit
     target_id: subdomain-1.1
@@ -587,12 +587,12 @@ concepts:
   - framework: nist_600
     target_id: harmful-bias
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-600-1/harmful-bias
-    target_label: Harmful Bias or Homogenization
+    target_label: Harmful Bias and Homogenization
     relation: broadMatch
   - framework: oecd
     target_id: principle-1.5-c
     target_uri: https://taxonomy.eticas.ai/external/oecd-ai/principle-1.5-c
-    target_label: 1.5(c) A systematic risk management approach across the AI system lifecycle
+    target_label: 1.5(c) — A systematic risk management approach across the AI system lifecycle
     relation: relatedMatch
   - framework: tc260
     target_id: 3.3.2a
@@ -1258,7 +1258,7 @@ concepts:
   - framework: iso_42001
     target_id: clause-10
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/clause-10
-    target_label: Clause 10 — Improvement
+    target_label: 10 Improvement
     relation: closeMatch
   - framework: aiuc1
     target_id: E.3
@@ -1907,7 +1907,7 @@ concepts:
   - framework: iso_42001
     target_id: clause-10
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/clause-10
-    target_label: Clause 10 — Improvement
+    target_label: 10 Improvement
     relation: closeMatch
   - framework: aiuc1
     target_id: E.10
@@ -2178,7 +2178,7 @@ concepts:
   - framework: oecd
     target_id: principle-1.4-b
     target_uri: https://taxonomy.eticas.ai/external/oecd-ai/principle-1.4-b
-    target_label: 1.4(b) Mechanisms to override, repair or decommission AI systems safely
+    target_label: 1.4(b) — Mechanisms to override, repair or decommission AI systems safely
     relation: relatedMatch
   - framework: mit
     target_id: subdomain-5.2
@@ -2971,13 +2971,13 @@ concepts:
   - framework: oecd
     target_id: principle-1.3-iii
     target_uri: https://taxonomy.eticas.ai/external/oecd-ai/principle-1.3-iii
-    target_label: 1.3(iii) Information on the data, factors, processes and logic behind a prediction,
+    target_label: 1.3(iii) — Information on the data, factors, processes and logic behind a prediction,
       content, recommendation or decision
     relation: relatedMatch
   - framework: oecd
     target_id: principle-1.3-iv
     target_uri: https://taxonomy.eticas.ai/external/oecd-ai/principle-1.3-iv
-    target_label: 1.3(iv) Information that enables those adversely affected to challenge the output
+    target_label: 1.3(iv) — Information that enables those adversely affected to challenge the output
     relation: relatedMatch
   - framework: dpv_ai
     target_id: A22-3-c
@@ -3009,12 +3009,12 @@ concepts:
   - framework: oecd
     target_id: principle-1.3-i
     target_uri: https://taxonomy.eticas.ai/external/oecd-ai/principle-1.3-i
-    target_label: 1.3(i) A general understanding of AI systems, including their capabilities and limitations
+    target_label: 1.3(i) — A general understanding of AI systems, including their capabilities and limitations
     relation: relatedMatch
   - framework: oecd
     target_id: principle-1.3-ii
     target_uri: https://taxonomy.eticas.ai/external/oecd-ai/principle-1.3-ii
-    target_label: 1.3(ii) Awareness of interactions with AI systems
+    target_label: 1.3(ii) — Awareness of interactions with AI systems
     relation: relatedMatch
 - id: stakeholder-communication
   type: category
@@ -3162,7 +3162,7 @@ concepts:
   - framework: oecd
     target_id: principle-1.2-b
     target_uri: https://taxonomy.eticas.ai/external/oecd-ai/principle-1.2-b
-    target_label: 1.2(b) Mechanisms and safeguards, such as capacity for human agency and oversight
+    target_label: 1.2(b) — Mechanisms and safeguards, such as capacity for human agency and oversight
     relation: relatedMatch
   - framework: mit
     target_id: domain-5
@@ -3329,7 +3329,7 @@ concepts:
   - framework: oecd
     target_id: principle-1.4-b
     target_uri: https://taxonomy.eticas.ai/external/oecd-ai/principle-1.4-b
-    target_label: 1.4(b) Mechanisms to override, repair or decommission AI systems safely
+    target_label: 1.4(b) — Mechanisms to override, repair or decommission AI systems safely
     relation: relatedMatch
   - framework: mit
     target_id: subdomain-5.2
@@ -3444,7 +3444,7 @@ concepts:
   - framework: iso_42001
     target_id: clause-7.2
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/clause-7.2
-    target_label: Clause 7.2 — Competence
+    target_label: 7.2 Competence
     relation: relatedMatch
   - framework: nist_rmf
     target_id: govern-4
@@ -3573,7 +3573,7 @@ concepts:
   - framework: oecd
     target_id: recommendation-2.3-b
     target_uri: https://taxonomy.eticas.ai/external/oecd-ai/recommendation-2.3-b
-    target_label: 2.3(b) Reviewing and adapting policy and regulatory frameworks and assessment mechanisms
+    target_label: 2.3(b) — Reviewing and adapting policy and regulatory frameworks and assessment mechanisms
       for AI
     relation: relatedMatch
   - framework: mit

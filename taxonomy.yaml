@@ -1589,7 +1589,7 @@ concepts:
     target_id: clause-10
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/clause-10
     target_label: 10 Improvement
-    relation: closeMatch
+    relation: relatedMatch
   - framework: aiuc1
     target_id: E.3
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/E.3
@@ -1722,12 +1722,6 @@ concepts:
     target_id: C.3
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/C.3
     target_label: Prevent harmful outputs
-    relation: relatedMatch
-  - framework: coe_ai_convention
-    target_id: article-7
-    target_uri: https://taxonomy.eticas.ai/external/coe-cets-225/article-7
-    target_label: Article 7 – Human dignity and individual autonomy
-    target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_7
     relation: relatedMatch
   - framework: tc260
     target_id: 3.3.2d

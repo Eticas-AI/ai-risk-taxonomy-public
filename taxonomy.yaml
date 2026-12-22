@@ -799,7 +799,17 @@ concepts:
     target_id: standard
     target_uri: https://taxonomy.eticas.ai/external/ieee-7002/standard
     target_label: IEEE 7002-2022 (whole standard)
-    relation: closeMatch
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-7.4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-7.4
+    target_label: 7.4 Risk assessment
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: definition-privacy-risk
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/definition-privacy-risk
+    target_label: 3.1, privacy risk
+    relation: narrowMatch
   - framework: nist_rmf
     target_id: privacy-enhanced
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/privacy-enhanced
@@ -908,6 +918,26 @@ concepts:
     target_label: Article 11(a)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_11
     relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-6.2-basis-and-purposes
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.2-basis-and-purposes
+    target_label: 6.2, Basis and purposes
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-6.2-special-categories
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.2-special-categories
+    target_label: 6.2, Special categories
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-6.2-international-cross-jurisdiction-data-transfers
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.2-international-cross-jurisdiction-data-transfers
+    target_label: 6.2, International/cross-jurisdiction data transfers
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-6.2-notice
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.2-notice
+    target_label: 6.2, Notice
+    relation: relatedMatch
   - framework: ieee_7003
     target_id: clause-7.4.2.1
     target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-7.4.2.1
@@ -977,6 +1007,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/A.5
     target_label: Implement customer data policies
     relation: closeMatch
+  - framework: ieee_7002
+    target_id: clause-6.2-third-parties
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.2-third-parties
+    target_label: 6.2, Third parties, e.g., vendors and suppliers
+    relation: relatedMatch
 - id: privacy-data-protection
   type: group
   broader: privacy-confidentiality
@@ -1049,6 +1084,31 @@ concepts:
     target_label: Article 11(a)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_11
     relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-6.2-retention
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.2-retention
+    target_label: 6.2, Retention
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-9.2-end-of-life
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-9.2-end-of-life
+    target_label: Table 2, End of life
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-7.3.2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-7.3.2
+    target_label: 7.3.2 Privacy capabilities and objectives
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-6.2-security
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.2-security
+    target_label: 6.2, Security
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-6.2-rights
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.2-rights
+    target_label: 6.2, Rights
+    relation: relatedMatch
   - framework: tc260
     target_id: 6.2.6
     target_uri: https://taxonomy.eticas.ai/external/tc260/6.2.6
@@ -1073,6 +1133,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/coe-cets-225/article-11-a
     target_label: Article 11(a)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_11
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-6.2-privacy-enhancing-technologies-and-techniques
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.2-privacy-enhancing-technologies-and-techniques
+    target_label: 6.2, Privacy enhancing technologies and techniques
     relation: relatedMatch
   - framework: nist_600
     target_id: data-privacy
@@ -1576,6 +1641,11 @@ concepts:
     target_label: Article 16(2)(e)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_16
     relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-8.3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-8.3
+    target_label: 8.3 Ongoing system privacy risk management
+    relation: relatedMatch
   - framework: ieee_7003
     target_id: clause-9.3.4.1
     target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-9.3.4.1
@@ -1942,6 +2012,11 @@ concepts:
     target_label: Article 16 – Risk and impact management framework
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_16
     relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-6.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.1
+    target_label: 6.1 General
+    relation: relatedMatch
   - framework: nist_rmf
     target_id: govern-function
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/govern-function
@@ -2042,6 +2117,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/coe-cets-225/article-9
     target_label: Article 9 – Accountability and responsibility
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_9
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-6.3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.3
+    target_label: 6.3 Roles and responsibilities
     relation: relatedMatch
   - framework: ieee_7003
     target_id: clause-4.4
@@ -2190,6 +2270,11 @@ concepts:
     target_label: Article 14(2)(a)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_14
     relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-7.3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-7.3
+    target_label: 7.3 System functionality and design
+    relation: relatedMatch
   - framework: ieee_7003
     target_id: clause-5.1
     target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-5.1
@@ -2321,6 +2406,16 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/E.10
     target_label: Document regulatory compliance
     relation: closeMatch
+  - framework: ieee_7002
+    target_id: clause-5.2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-5.2
+    target_label: 5.2 Regulatory context
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-9.2-validation
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-9.2-validation
+    target_label: Table 2, Validation
+    relation: relatedMatch
   - framework: tc260
     target_id: appendix-2-2
     target_uri: https://taxonomy.eticas.ai/external/tc260/appendix-2-2
@@ -2495,6 +2590,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.7
     target_label: A.7 Data for AI systems
     relation: closeMatch
+  - framework: ieee_7002
+    target_id: clause-7.3.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-7.3.1
+    target_label: 7.3.1 Data map
+    relation: relatedMatch
   - framework: ieee_7003
     target_id: clause-7.4.2.1
     target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-7.4.2.1
@@ -3015,6 +3115,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.10
     target_label: A.10 Third-party and customer relationships
     relation: closeMatch
+  - framework: ieee_7002
+    target_id: clause-6.2-third-parties
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.2-third-parties
+    target_label: 6.2, Third parties, e.g., vendors and suppliers
+    relation: relatedMatch
   - framework: nist_600
     target_id: value-chain
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-600-1/value-chain
@@ -3091,6 +3196,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/E.1
     target_label: AI failure plan for security breaches + E.2 for harmful outputs
     relation: closeMatch
+  - framework: ieee_7002
+    target_id: clause-6.2-incident-response
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.2-incident-response
+    target_label: 6.2, Incident response
+    relation: relatedMatch
   - framework: nist_rmf
     target_id: manage-4.3
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/manage-4.3
@@ -4121,6 +4231,16 @@ concepts:
     target_id: clause-7.2
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/clause-7.2
     target_label: 7.2 Competence
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-6.5
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.5
+    target_label: 6.5 Governance and accountability functions
+    relation: relatedMatch
+  - framework: ieee_7002
+    target_id: clause-6.4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.4
+    target_label: 6.4 Training
     relation: relatedMatch
   - framework: nist_rmf
     target_id: govern-4

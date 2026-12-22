@@ -82,15 +82,25 @@ concepts:
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_10
     relation: closeMatch
   - framework: ieee_7003
-    target_id: clause-7
-    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-7
-    target_label: Clause 7 — Data Representation
+    target_id: clause-7.4.2.2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-7.4.2.2
+    target_label: 7.4.2.2 Data Exploration
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-9.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-9.1
+    target_label: 9.1 Purpose
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: A.2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/A.2
+    target_label: A.2 Understanding Algorithmic Bias and Aspects of Human Bias
     relation: closeMatch
   - framework: ieee_7003
-    target_id: clause-9
-    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-9
-    target_label: Clause 9 — Evaluation
-    relation: closeMatch
+    target_id: clause-8.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-8.1
+    target_label: 8.1 Purpose
+    relation: relatedMatch
   - framework: nist_rmf
     target_id: fair
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/fair
@@ -164,6 +174,21 @@ concepts:
     target_label: Article 10(4)
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_10/par_4/2026-07-27
     relation: relatedMatch
+  - framework: ieee_7003
+    target_id: E.3.4.5
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/E.3.4.5
+    target_label: E.3.4.5 Language and culture
+    relation: narrowMatch
+  - framework: ieee_7003
+    target_id: E.3.4.7
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/E.3.4.7
+    target_label: E.3.4.7 Race and nationality
+    relation: narrowMatch
+  - framework: ieee_7003
+    target_id: E.3.4.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/E.3.4.1
+    target_label: E.3.4.1 Cultural aesthetics
+    relation: narrowMatch
   - framework: nist_600
     target_id: harmful-bias
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-600-1/harmful-bias
@@ -220,6 +245,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.6.2.6
     target_label: A.6.2.6 AI system operation and monitoring
     relation: closeMatch
+  - framework: ieee_7003
+    target_id: clause-9.3.4.2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-9.3.4.2
+    target_label: 9.3.4.2 During an iteration of the ongoing evaluation process
+    relation: relatedMatch
   - framework: nist_rmf
     target_id: systemic-bias
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/systemic-bias
@@ -243,6 +273,16 @@ concepts:
   - post-processing
   source: HRA
   mappings:
+  - framework: ieee_7003
+    target_id: E.2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/E.2
+    target_label: E.2 Impact of cultural bias on AIS
+    relation: closeMatch
+  - framework: ieee_7003
+    target_id: E.3.4.4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/E.3.4.4
+    target_label: E.3.4.4 Gender and sexuality
+    relation: closeMatch
   - framework: tc260
     target_id: 3.1.1b
     target_uri: https://taxonomy.eticas.ai/external/tc260/3.1.1b
@@ -373,6 +413,31 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/C.5
     target_label: Prevent customer-defined high-risk outputs
     relation: narrowMatch
+  - framework: ieee_7003
+    target_id: clause-7.4.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-7.4.1
+    target_label: 7.4.1 Action purposes
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-7.4.2.3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-7.4.2.3
+    target_label: 7.4.2.3 Mapping Data for the Bias Profile
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: annex-d
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/annex-d
+    target_label: Annex D Measuring Bias
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-7.4.2.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-7.4.2.1
+    target_label: 7.4.2.1 Metadata Actions
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: E.3.4.4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/E.3.4.4
+    target_label: E.3.4.4 Gender and sexuality
+    relation: narrowMatch
   - framework: nist_rmf
     target_id: fair
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/fair
@@ -413,6 +478,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/coe-cets-225/article-10-2
     target_label: Article 10(2)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_10
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-9.2.4.3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-9.2.4.3
+    target_label: 9.2.4.3 Stakeholders, risk and impact, and other stages of the AIS life cycle
     relation: relatedMatch
   - framework: nist_rmf
     target_id: fair
@@ -489,6 +559,41 @@ concepts:
     target_label: Article 10(1)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_10
     relation: relatedMatch
+  - framework: ieee_7003
+    target_id: B.6
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/B.6
+    target_label: B.6 Protected attributes
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-6.4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-6.4
+    target_label: 6.4 Actions
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: B.7
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/B.7
+    target_label: B.7 Defining Fairness
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: D.3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/D.3
+    target_label: D.3 Granularity of testing
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-9.2.4.4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-9.2.4.4
+    target_label: 9.2.4.4 Concluding the bias evaluation process
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: E.3.4.2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/E.3.4.2
+    target_label: E.3.4.2 Disability and culture
+    relation: narrowMatch
+  - framework: ieee_7003
+    target_id: E.3.4.3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/E.3.4.3
+    target_label: E.3.4.3 Economic cultures
+    relation: narrowMatch
   - framework: nist_rmf
     target_id: fair
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/fair
@@ -609,6 +714,11 @@ concepts:
     target_label: Article 10(2)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_10
     relation: relatedMatch
+  - framework: ieee_7003
+    target_id: E.3.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/E.3.1
+    target_label: E.3.1 Algorithmic culture
+    relation: closeMatch
   - framework: nist_rmf
     target_id: systemic-bias
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/systemic-bias
@@ -797,6 +907,16 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/coe-cets-225/article-11-a
     target_label: Article 11(a)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_11
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-7.4.2.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-7.4.2.1
+    target_label: 7.4.2.1 Metadata Actions
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: C.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/C.1
+    target_label: C.1 Tasks for Assessment
     relation: relatedMatch
   - framework: tc260
     target_id: 3.1.2a
@@ -1286,6 +1406,26 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.6.2.6
     target_label: A.6.2.6 AI system operation and monitoring
     relation: closeMatch
+  - framework: ieee_7003
+    target_id: clause-9.3.4.2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-9.3.4.2
+    target_label: 9.3.4.2 During an iteration of the ongoing evaluation process
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: definition-data-drift
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/definition-data-drift
+    target_label: data drift
+    relation: narrowMatch
+  - framework: ieee_7003
+    target_id: definition-concept-drift
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/definition-concept-drift
+    target_label: concept drift
+    relation: narrowMatch
+  - framework: ieee_7003
+    target_id: definition-model-decay
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/definition-model-decay
+    target_label: model decay
+    relation: closeMatch
   - framework: tc260
     target_id: 3.1.1c
     target_uri: https://taxonomy.eticas.ai/external/tc260/3.1.1c
@@ -1435,6 +1575,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/coe-cets-225/article-16-2e
     target_label: Article 16(2)(e)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_16
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-9.3.4.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-9.3.4.1
+    target_label: 9.3.4.1 Ongoing evaluation process set up
     relation: relatedMatch
   - framework: nist_rmf
     target_id: manage-4.1
@@ -1898,6 +2043,16 @@ concepts:
     target_label: Article 9 – Accountability and responsibility
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_9
     relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-4.4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-4.4
+    target_label: 4.4 Actions
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-8.4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-8.4
+    target_label: 8.4 Actions
+    relation: relatedMatch
   - framework: nist_rmf
     target_id: govern-2.1
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/govern-2.1
@@ -2034,6 +2189,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/coe-cets-225/article-14-2a
     target_label: Article 14(2)(a)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_14
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-5.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-5.1
+    target_label: 5.1 Purpose
     relation: relatedMatch
 - id: limited-auditability
   type: category
@@ -2196,6 +2356,11 @@ concepts:
     target_label: Article 16(2)(g)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_16
     relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-8.4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-8.4
+    target_label: 8.4 Actions
+    relation: relatedMatch
   - framework: nist_rmf
     target_id: manage-4.1
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/manage-4.1
@@ -2259,6 +2424,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/coe-cets-225/article-16-2g
     target_label: Article 16(2)(g)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_16
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: C.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/C.1
+    target_label: C.1 Tasks for Assessment
     relation: relatedMatch
   - framework: nist_rmf
     target_id: map-3
@@ -2325,6 +2495,21 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.7
     target_label: A.7 Data for AI systems
     relation: closeMatch
+  - framework: ieee_7003
+    target_id: clause-7.4.2.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-7.4.2.1
+    target_label: 7.4.2.1 Metadata Actions
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-7.4.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-7.4.1
+    target_label: 7.4.1 Action purposes
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-9.2.4.2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-9.2.4.2
+    target_label: 9.2.4.2 Data
+    relation: relatedMatch
   - framework: nist_rmf
     target_id: map-2.3
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/map-2.3
@@ -3660,6 +3845,11 @@ concepts:
     target_label: Article 14(4)(b) — awareness of the tendency to rely or over-rely on the system's output
       (automation bias)
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_14/par_4/pnt_b/2026-07-27
+    relation: relatedMatch
+  - framework: ieee_7003
+    target_id: clause-9.3.4.1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-9.3.4.1
+    target_label: 9.3.4.1 Ongoing evaluation process set up
     relation: relatedMatch
   - framework: nist_600
     target_id: human-ai-configuration

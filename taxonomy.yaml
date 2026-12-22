@@ -81,6 +81,11 @@ concepts:
     target_label: Article 10 – Equality and non-discrimination
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_10
     relation: closeMatch
+  - framework: ieee_7001
+    target_id: clause-5.2.1-level-3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.2.1-level-3
+    target_label: 5.2.1 Validation and certification agencies and auditors, Level 3
+    relation: relatedMatch
   - framework: ieee_7003
     target_id: clause-7.4.2.2
     target_uri: https://taxonomy.eticas.ai/external/ieee-7003/clause-7.4.2.2
@@ -795,6 +800,11 @@ concepts:
     target_label: Article 11 – Privacy and personal data protection
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_11
     relation: closeMatch
+  - framework: ieee_7001
+    target_id: clause-5.1.2-level-4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.1.2-level-4
+    target_label: 5.1.2 The general public and bystanders, Level 4
+    relation: relatedMatch
   - framework: ieee_7002
     target_id: standard
     target_uri: https://taxonomy.eticas.ai/external/ieee-7002/standard
@@ -917,6 +927,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/coe-cets-225/article-11-a
     target_label: Article 11(a)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_11
+    relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.1.2-level-2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.1.2-level-2
+    target_label: 5.1.2 The general public and bystanders, Level 2
     relation: relatedMatch
   - framework: ieee_7002
     target_id: clause-6.2-basis-and-purposes
@@ -1759,6 +1774,11 @@ concepts:
     target_label: Article 8 – Transparency and oversight
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_8
     relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.1.2-level-1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.1.2-level-1
+    target_label: 5.1.2 The general public and bystanders, Level 1
+    relation: relatedMatch
   - framework: nist_600
     target_id: information-integrity
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-600-1/information-integrity
@@ -2012,6 +2032,11 @@ concepts:
     target_label: Article 16 – Risk and impact management framework
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_16
     relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.2.3-level-3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.2.3-level-3
+    target_label: 5.2.3 Expert advisors in administrative actions or litigation, Level 3
+    relation: relatedMatch
   - framework: ieee_7002
     target_id: clause-6.1
     target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.1
@@ -2117,6 +2142,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/coe-cets-225/article-9
     target_label: Article 9 – Accountability and responsibility
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_9
+    relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.1.2-level-3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.1.2-level-3
+    target_label: 5.1.2 The general public and bystanders, Level 3
     relation: relatedMatch
   - framework: ieee_7002
     target_id: clause-6.3
@@ -2270,6 +2300,16 @@ concepts:
     target_label: Article 14(2)(a)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_14
     relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.1.1-level-1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.1.1-level-1
+    target_label: 5.1.1 Users of autonomous systems, Level 1
+    relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.2.1-level-3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.2.1-level-3
+    target_label: 5.2.1 Validation and certification agencies and auditors, Level 3
+    relation: relatedMatch
   - framework: ieee_7002
     target_id: clause-7.3
     target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-7.3
@@ -2309,6 +2349,21 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/E.15
     target_label: Log AI system activity
     relation: closeMatch
+  - framework: ieee_7001
+    target_id: clause-5.2.2-level-2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.2.2-level-2
+    target_label: 5.2.2 Incident investigators, Level 2
+    relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.2.2-level-4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.2.2-level-4
+    target_label: 5.2.2 Incident investigators, Level 4
+    relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.2.3-level-4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.2.3-level-4
+    target_label: 5.2.3 Expert advisors in administrative actions or litigation, Level 4
+    relation: relatedMatch
   - framework: nist_rmf
     target_id: measure-2.8
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/measure-2.8
@@ -2364,6 +2419,16 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/E.10
     target_label: Document regulatory compliance
     relation: closeMatch
+  - framework: ieee_7001
+    target_id: clause-5.2.3-level-1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.2.3-level-1
+    target_label: 5.2.3 Expert advisors in administrative actions or litigation, Level 1
+    relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.2.3-level-2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.2.3-level-2
+    target_label: 5.2.3 Expert advisors in administrative actions or litigation, Level 2
+    relation: relatedMatch
   - framework: nist_rmf
     target_id: govern-1
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/govern-1
@@ -2520,6 +2585,11 @@ concepts:
     target_label: Article 16(2)(g)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_16
     relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.2.1-level-2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.2.1-level-2
+    target_label: 5.2.1 Validation and certification agencies and auditors, Level 2
+    relation: relatedMatch
   - framework: ieee_7003
     target_id: C.1
     target_uri: https://taxonomy.eticas.ai/external/ieee-7003/C.1
@@ -2590,6 +2660,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/iso-42001/A.7
     target_label: A.7 Data for AI systems
     relation: closeMatch
+  - framework: ieee_7001
+    target_id: clause-5.2.1-level-5
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.2.1-level-5
+    target_label: 5.2.1 Validation and certification agencies and auditors, Level 5
+    relation: relatedMatch
   - framework: ieee_7002
     target_id: clause-7.3.1
     target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-7.3.1
@@ -3196,6 +3271,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/aiuc-1/E.1
     target_label: AI failure plan for security breaches + E.2 for harmful outputs
     relation: closeMatch
+  - framework: ieee_7001
+    target_id: clause-5.2.2
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.2.2
+    target_label: 5.2.2 Incident investigators
+    relation: relatedMatch
   - framework: ieee_7002
     target_id: clause-6.2-incident-response
     target_uri: https://taxonomy.eticas.ai/external/ieee-7002/clause-6.2-incident-response
@@ -3479,7 +3559,7 @@ concepts:
     target_id: standard
     target_uri: https://taxonomy.eticas.ai/external/ieee-7001/standard
     target_label: IEEE 7001-2021 (whole standard)
-    relation: closeMatch
+    relation: relatedMatch
   - framework: nist_rmf
     target_id: explainable-interpretable
     target_uri: https://taxonomy.eticas.ai/external/nist-ai-rmf/explainable-interpretable
@@ -3559,6 +3639,16 @@ concepts:
     target_uri: http://data.europa.eu/eli/reg/2024/1689/art_13/par_1/2026-07-27
     target_label: Article 13(1)
     target_url: https://eur-lex.europa.eu/eli/reg/2024/1689/art_13/par_1/2026-07-27
+    relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.1.1-level-3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.1.1-level-3
+    target_label: 5.1.1 Users of autonomous systems, Level 3
+    relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.1.1-level-4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.1.1-level-4
+    target_label: 5.1.1 Users of autonomous systems, Level 4
     relation: relatedMatch
   - framework: nist_rmf
     target_id: explainable-interpretable
@@ -3770,6 +3860,16 @@ concepts:
     target_label: Article 14(2)(a)
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_14
     relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.1.1-level-1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.1.1-level-1
+    target_label: 5.1.1 Users of autonomous systems, Level 1
+    relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.1.2-level-3
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.1.2-level-3
+    target_label: 5.1.2 The general public and bystanders, Level 3
+    relation: relatedMatch
   - framework: tc260
     target_id: 4.2.1a
     target_uri: https://taxonomy.eticas.ai/external/tc260/4.2.1a
@@ -3839,6 +3939,11 @@ concepts:
     target_uri: https://taxonomy.eticas.ai/external/coe-cets-225/article-8
     target_label: Article 8 – Transparency and oversight
     target_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601081#art_8
+    relation: relatedMatch
+  - framework: ieee_7001
+    target_id: clause-5.1.2-level-1
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.1.2-level-1
+    target_label: 5.1.2 The general public and bystanders, Level 1
     relation: relatedMatch
   - framework: tc260
     target_id: 3.2.2b
@@ -4604,6 +4709,11 @@ concepts:
   lifecycle_stages:
   - post-processing
   mappings:
+  - framework: ieee_7001
+    target_id: clause-5.2.2-level-4
+    target_uri: https://taxonomy.eticas.ai/external/ieee-7001/clause-5.2.2-level-4
+    target_label: 5.2.2 Incident investigators, Level 4
+    relation: relatedMatch
   - framework: csa_agentic_profile
     target_id: AG-GV.2
     target_uri: https://taxonomy.eticas.ai/external/csa-agentic-profile/AG-GV.2
